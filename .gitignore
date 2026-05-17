@@ -1,0 +1,12 @@
+.env
+.env.local
+wallets.txt
+*.egg-info/
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+.pytest_cache/
+.holder-hunt/
+*.db
